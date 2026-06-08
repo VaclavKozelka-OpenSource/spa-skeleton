@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background rounded square -->
+  <rect width="64" height="64" rx="12" fill="#0f1117"/>
+  
+  <!-- Outer hexagon -->
+  <polygon 
+    points="32,6  54,18  54,46  32,58  10,46  10,18"
+    fill="none" 
+    stroke="#3b82f6" 
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Inner hexagon (subtle fill) -->
+  <polygon 
+    points="32,13  47,21.5  47,42.5  32,51  17,42.5  17,21.5"
+    fill="#1a2540"
+    stroke="#3b82f6"
+    stroke-width="0.8"
+    stroke-opacity="0.35"
+    stroke-linejoin="round"
+  />
+  
+  <!-- T letter -->
+  <text 
+    x="32" y="34"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="'JetBrains Mono', 'Fira Mono', 'Courier New', monospace"
+    font-weight="700"
+    font-size="24"
+    fill="#e2e8f0"
+    letter-spacing="-0.5"
+  >T</text>
+  
+  <!-- Small accent dot at bottom of hexagon -->
+  <circle cx="32" cy="45" r="2.2" fill="#3b82f6"/>
+</svg>

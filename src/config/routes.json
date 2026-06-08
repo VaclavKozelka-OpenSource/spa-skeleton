@@ -1,0 +1,8 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "view": "home-page",
+    "layout": "default-layout"
+  }
+]
