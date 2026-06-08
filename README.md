@@ -4,27 +4,12 @@ Základní šablona pro vytváření aplikací s [`@VaclavKozelka-OpenSource/spa
 
 ## Spuštění projektu
 
-### Lokálně (bez Dockeru)
-
 ```bash
 npm install
 npm run dev
 ```
 
 Aplikace bude spuštěna na `http://localhost:5173`.
-
-### V Dockeru
-
-```bash
-make dev
-```
-
-Nebo ručně:
-
-```bash
-docker compose up -d
-docker compose logs -f app
-```
 
 ## Struktura projektu
 
@@ -339,13 +324,7 @@ Vygeneruje optimalizovanou aplikaci v adresáři `dist/`.
 npm run preview
 ```
 
-Nebo v Dockeru:
-
-```bash
-make serve
-```
-
-Aplikace bude dostupná na `http://localhost:3000`.
+Aplikace bude dostupná na `http://localhost:4173`.
 
 ## Tipy a triky
 
